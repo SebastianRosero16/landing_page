@@ -1,7 +1,7 @@
 export default function Franchise() {
   return (
     <section id="locations" className="max-w-7xl mx-auto px-4 py-10">
-      <div className="bg-white rounded-3xl px-8 py-8 flex flex-col md:flex-row items-center gap-8">
+      <div className="bg-white rounded-3xl px-8 py-8 flex flex-col md:flex-row items-center gap-8 shadow-sm border border-gray-100">
 
         {/* LEFT: text + button */}
         <div className="flex-1 min-w-0">
